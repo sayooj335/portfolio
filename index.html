@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SayoojSunil-Portfolio</title>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
+  <script src="theme.js"></script>
+</head>
+
+<body>
+  <!-- Global Background Animation -->
+  <div class="site-bg">
+    <canvas id="particlesCanvas"></canvas>
+  </div>
+
+  <!--Navbar-->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-transparent fixed-top">
+    <div class="container">
+
+      <!-- Toggle Button -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Collapsible Menu -->
+      <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+        <ul class="navbar-nav gap-4 align-items-center">
+          <li class="nav-item"><a class="nav-link fw-semibold" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold" href="#skills">Skill</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold" href="#contact">Contact</a></li>
+          <li class="nav-item">
+            <a href="#resume" class="btn btn-violet rounded-pill px-4 py-2" style="font-weight: 700;">Resume</a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </nav>
+
+
+
+
+  <!--HERO SECTION -->
+
+  <section class="hero d-flex align-items-center justify-content-center text-center" id="home">
+
+    <div class="container position-relative hero-content">
+
+      <!-- Glowing Halo and Profile Image -->
+      <div class="hero-profile-container fade-up mb-4">
+        <div class="halo-ring"></div>
+        <img src="./sayooj_profile_fixed.png" class="profile-hero-img float-anim" alt="Sayooj Sunil">
+      </div>
+
+      <h1 class="fw-bold display-3 text-white fade-up delay-1 mb-3 hero-title"
+        style="font-family: 'Playfair Display', serif;">
+        Hi, I am Sayooj Sunil
+      </h1>
+
+      <div class="typing-wrapper fade-up delay-2 mb-3">
+        <p class="lead fw-bold d-inline m-0 text-white" style="font-size: 2.2rem;">I am a <span class="typing-text"
+            style="color: #fff;" id="typewriter"></span></p><span class="typing-cursor"></span>
+      </div>
+
+      <!-- Tech Stack -->
+      <div class="fade-up delay-3 mb-5 tech-stack-line">
+        <span class="tech-item">React</span> <span class="tech-sep">|</span>
+        <span class="tech-item">Python</span> <span class="tech-sep">|</span>
+        <span class="tech-item">Django</span> <span class="tech-sep">|</span>
+        <span class="tech-item">REST API</span> <span class="tech-sep">|</span>
+        <span class="tech-item">MySQL</span>
+      </div>
+
+      <div class="mt-4 fade-up delay-4 d-flex flex-wrap justify-content-center gap-4">
+        <a href="#projects" class="btn btn-premium btn-premium-outline neon-glow hover-scale">
+          View My Work
+        </a>
+        <a href="Sayooj_Sunil_Resume.pdf" download class="btn btn-premium btn-premium-solid neon-glow hover-scale">
+          Download Resume <i class="fa-solid fa-download ms-2"></i>
+        </a>
+      </div>
+
+    </div>
+
+    <!-- Scroll Indicator -->
+    <a href="#about" class="scroll-indicator fade-up delay-4">
+      <i class="fa-solid fa-chevron-down"></i>
+    </a>
+
+  </section>
+
+  <!--About-->
+  <section class="about-section py-5" id="about">
+    <div class="container">
+      <div class="about-card-featured fade-up">
+        <div class="row g-0 align-items-stretch">
+          <!-- Image Section -->
+          <div class="col-lg-5 about-img-col">
+            <div class="about-image-container">
+              <div class="image-glow-backing"></div>
+              <img src="./sayooj_profile_fixed.png" class="about-featured-img" alt="Sayooj Sunil">
+            </div>
+          </div>
+          <!-- Content Section -->
+          <div class="col-lg-7 about-content-col">
+            <div class="about-card-body p-4 p-md-5">
+              <span class="about-subtitle">Full Stack Developer</span>
+              <h2 class="display-5 fw-bold text-white mb-4">About <span class="text-violet">Me</span></h2>
+              
+              <p class="about-text-premium mb-4">
+                I am Sayooj Sunil, a Full Stack Developer with a strong focus on building scalable, high-performance, and user-centric web applications. With hands-on experience in Python, Django, and modern frontend frameworks, I specialize in developing seamless digital solutions that combine clean design with robust backend architecture.
+              </p>
+              
+              <p class="about-text-premium mb-5">
+                I continuously strive to enhance my technical skills by exploring emerging technologies and best development practices. My goal is to contribute to innovative projects where I can grow as a developer while delivering meaningful results.
+              </p>
+
+              <!-- Quick Facts / Stats -->
+              <div class="about-facts-grid">
+                <div class="fact-item">
+                  <span class="fact-number">Python</span>
+                  <span class="fact-label">Core Expertise</span>
+                </div>
+                <div class="fact-item">
+                  <span class="fact-number">Full Stack</span>
+                  <span class="fact-label">Developer</span>
+                </div>
+                <div class="fact-item">
+                  <span class="fact-number">Bangalore</span>
+                  <span class="fact-label">Location</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--Skills-->
+  <section id="skills" class="py-5 skills-section">
+    <div class="container text-center">
+
+      <h2 class="mb-4 display-5 fw-bold text-white fade-up">
+        Technical <span class="text-violet">Arsenal</span>
+      </h2>
+
+      <!-- Skill Categories -->
+      <div class="bento-skills-grid fade-up delay-1">
+        <!-- Main Highlight -->
+        <div class="bento-item bento-large">
+          <div class="bento-content">
+            <i class="fa-brands fa-react bento-icon"></i>
+            <h3>React.js</h3>
+            <p>Building dynamic, high-performance user interfaces.</p>
+          </div>
+        </div>
+
+        <div class="bento-item bento-medium">
+          <div class="bento-content">
+            <i class="fa-brands fa-python bento-icon"></i>
+            <h3>Python</h3>
+          </div>
+        </div>
+
+        <div class="bento-item bento-small">
+          <div class="bento-content">
+            <i class="fa-brands fa-js bento-icon"></i>
+            <h3>JavaScript</h3>
+          </div>
+        </div>
+
+        <div class="bento-item bento-medium">
+          <div class="bento-content">
+            <i class="fa-solid fa-server bento-icon"></i>
+            <h3>Django</h3>
+          </div>
+        </div>
+
+        <div class="bento-item bento-small">
+          <div class="bento-content">
+            <i class="fa-brands fa-html5 bento-icon"></i>
+            <h3>HTML5</h3>
+          </div>
+        </div>
+
+        <div class="bento-item bento-small">
+          <div class="bento-content">
+            <i class="fa-brands fa-css3-alt bento-icon"></i>
+            <h3>CSS3</h3>
+          </div>
+        </div>
+
+        <div class="bento-item bento-small">
+          <div class="bento-content">
+            <i class="fa-brands fa-bootstrap bento-icon"></i>
+            <h3>Bootstrap</h3>
+          </div>
+        </div>
+
+        <div class="bento-item bento-wide">
+          <div class="bento-content">
+            <i class="fa-solid fa-network-wired bento-icon"></i>
+            <h3>RESTful APIs</h3>
+            <p>Architecting secure services and database management.</p>
+          </div>
+        </div>
+
+        <div class="bento-item bento-small">
+          <div class="bento-content">
+            <i class="fa-solid fa-database bento-icon"></i>
+            <h3>MySQL</h3>
+          </div>
+        </div>
+
+        <div class="bento-item bento-small">
+          <div class="bento-content">
+            <i class="fa-solid fa-leaf bento-icon"></i>
+            <h3>MongoDB</h3>
+          </div>
+        </div>
+
+        <div class="bento-item bento-small">
+          <div class="bento-content">
+            <i class="fa-brands fa-git-alt bento-icon"></i>
+            <h3>Git</h3>
+          </div>
+        </div>
+
+        <div class="bento-item bento-small">
+          <div class="bento-content">
+            <i class="fa-brands fa-github bento-icon"></i>
+            <h3>GitHub</h3>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!--Projects-->
+  <section id="projects" class="projects-section py-5">
+
+    <div class="container">
+
+      <h2 class="text-center text-white mb-5 display-5 fw-bold">
+        Featured <span class="text-violet">Projects</span>
+      </h2>
+
+      <div class="project-showcase mt-5">
+
+        <!-- Project 1 (Text Left, Image Right) -->
+        <div class="row align-items-center mb-5 pb-5 project-row">
+          <!-- Text Left -->
+          <div class="col-lg-5 order-2 order-lg-1 text-center text-lg-start">
+            <h3 class="fw-bold text-white mb-3">My-G Clone</h3>
+            <p class="text-secondary mb-4 fs-5" style="line-height: 1.6;">
+              A responsive e-commerce UI inspired by myG with products, navigation, and beautiful clean design.
+            </p>
+            <div class="mb-4 d-flex flex-wrap gap-2 justify-content-center justify-content-lg-start">
+              <span class="badge border border-secondary px-3 py-2 text-light"
+                style="background: rgba(255,255,255,0.05);">HTML</span>
+              <span class="badge border border-secondary px-3 py-2 text-light"
+                style="background: rgba(255,255,255,0.05);">CSS</span>
+            </div>
+            <div class="d-flex gap-3 justify-content-center justify-content-lg-start mt-4">
+              <a href="https://github.com/AshfahAshraf/myG-E-Commerce-website.git"
+                class="btn btn-outline-light rounded-pill px-4 py-2">
+                <i class="fa-brands fa-github"></i> Source Code
+              </a>
+              <a href="https://my-g-e-commerce-website.vercel.app/" class="btn btn-violet rounded-pill px-4 py-2"
+                target="_blank">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+              </a>
+            </div>
+          </div>
+          <!-- Image Right -->
+          <div class="col-lg-6 offset-lg-1 order-1 order-lg-2 mb-4 mb-lg-0">
+            <div class="project-image-wrapper">
+              <img src="./myg.png" class="img-fluid" alt="My-G Clone">
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 (Image Left, Text Right) -->
+        <div class="row align-items-center mb-5 pb-5 project-row">
+          <!-- Image Left -->
+          <div class="col-lg-6 order-1 mb-4 mb-lg-0">
+            <div class="project-image-wrapper">
+              <img src="./calculator.png" class="img-fluid" alt="Calculator">
+            </div>
+          </div>
+          <!-- Text Right -->
+          <div class="col-lg-5 offset-lg-1 order-2 text-center text-lg-start">
+            <h3 class="fw-bold text-white mb-3">Calculator</h3>
+            <p class="text-secondary mb-4 fs-5" style="line-height: 1.6;">
+              A clean and highly responsive basic calculator web app made with core web technologies.
+            </p>
+            <div class="mb-4 d-flex flex-wrap gap-2 justify-content-center justify-content-lg-start">
+              <span class="badge border border-secondary px-3 py-2 text-light"
+                style="background: rgba(255,255,255,0.05);">HTML</span>
+              <span class="badge border border-secondary px-3 py-2 text-light"
+                style="background: rgba(255,255,255,0.05);">CSS</span>
+              <span class="badge border border-secondary px-3 py-2 text-light"
+                style="background: rgba(255,255,255,0.05);">JavaScript</span>
+            </div>
+            <div class="d-flex gap-3 justify-content-center justify-content-lg-start mt-4">
+              <a href="https://github.com/AshfahAshraf/Calculator.git"
+                class="btn btn-outline-light rounded-pill px-4 py-2">
+                <i class="fa-brands fa-github"></i> Source Code
+              </a>
+              <a href="https://calculator-chi-virid-51.vercel.app/" class="btn btn-violet rounded-pill px-4 py-2"
+                target="_blank">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 (Text Left, Image Right) -->
+        <div class="row align-items-center mb-5 pb-5 project-row">
+          <!-- Text Left -->
+          <div class="col-lg-5 order-2 order-lg-1 text-center text-lg-start">
+            <h3 class="fw-bold text-white mb-3">Personal Portfolio</h3>
+            <p class="text-secondary mb-4 fs-5" style="line-height: 1.6;">
+              A fully responsive portfolio website showcasing my skills, projects, and contact details. Built with
+              modern UI design, interactive scroll animations, and dark/light theme toggle.
+            </p>
+            <div class="mb-4 d-flex flex-wrap gap-2 justify-content-center justify-content-lg-start">
+              <span class="badge border border-secondary px-3 py-2 text-light"
+                style="background: rgba(255,255,255,0.05);">HTML/CSS</span>
+              <span class="badge border border-secondary px-3 py-2 text-light"
+                style="background: rgba(255,255,255,0.05);">Bootstrap</span>
+              <span class="badge border border-secondary px-3 py-2 text-light"
+                style="background: rgba(255,255,255,0.05);">JavaScript</span>
+              <span class="badge border border-secondary px-3 py-2 text-light"
+                style="background: rgba(255,255,255,0.05);">jQuery</span>
+            </div>
+            <div class="d-flex gap-3 justify-content-center justify-content-lg-start mt-4">
+              <a href="https://github.com/AshfahAshraf/Portfolio.git"
+                class="btn btn-outline-light rounded-pill px-4 py-2">
+                <i class="fa-brands fa-github"></i> Source Code
+              </a>
+              <a href="https://ashfahashrafportfolio.vercel.app/" class="btn btn-violet rounded-pill px-4 py-2"
+                target="_blank">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+              </a>
+            </div>
+          </div>
+          <!-- Image Right -->
+          <div class="col-lg-6 offset-lg-1 order-1 order-lg-2 mb-4 mb-lg-0">
+            <div class="project-image-wrapper">
+              <img src="./portfolio.png" class="img-fluid" alt="Portfolio Website">
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="contact-section py-5">
+    <div class="container">
+      <h2 class="text-center text-white mb-5 display-5 fw-bold">
+        Let's <span class="text-violet">Connect</span>
+      </h2>
+
+      <div class="contact-bento-grid fade-up delay-1">
+        <!-- Form Block -->
+        <div class="contact-bento-item bento-form">
+          <form class="d-flex flex-column gap-4">
+            <h3 class="fw-bold text-white mb-2">Send a Message</h3>
+            <div class="input-group-custom">
+              <input type="text" class="contact-input-new" required placeholder=" ">
+              <label>Full Name</label>
+            </div>
+            <div class="input-group-custom">
+              <input type="email" class="contact-input-new" required placeholder=" ">
+              <label>Email Address</label>
+            </div>
+            <div class="input-group-custom">
+              <textarea rows="4" class="contact-input-new" required placeholder=" "></textarea>
+              <label>Your Message</label>
+            </div>
+            <button type="submit" class="btn-premium btn-premium-solid w-100 py-3">
+              Send Message <i class="fa-solid fa-paper-plane ms-2"></i>
+            </button>
+          </form>
+        </div>
+
+        <!-- Info Blocks -->
+        <a href="mailto:sayooj2525@gmail.com" class="contact-bento-item bento-info email-box">
+          <i class="fa-regular fa-envelope bento-contact-icon"></i>
+          <div class="bento-contact-text">
+            <span>Email Me</span>
+            <p>sayooj2525@gmail.com</p>
+          </div>
+        </a>
+
+        <a href="https://www.linkedin.com/in/sayooj-sunil-9a5662352/" target="_blank" class="contact-bento-item bento-info linkedin-box">
+          <i class="fa-brands fa-linkedin-in bento-contact-icon"></i>
+          <div class="bento-contact-text">
+            <span>LinkedIn</span>
+            <p>Connect with me</p>
+          </div>
+        </a>
+
+        <a href="https://github.com/sayooj335" target="_blank" class="contact-bento-item bento-info github-box">
+          <i class="fa-brands fa-github bento-contact-icon"></i>
+          <div class="bento-contact-text">
+            <span>GitHub</span>
+            <p>Check my code</p>
+          </div>
+        </a>
+
+        <div class="contact-bento-item bento-info location-box">
+          <i class="fa-solid fa-map-pin bento-contact-icon"></i>
+          <div class="bento-contact-text">
+            <span>Location</span>
+            <p>Bangalore, India</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <footer class="footer-section py-4 text-center">
+    <p class="mb-0 text-white">
+      &copy; 2025 <span class="text-violet fw-bold">Sayooj Sunil</span>. All rights reserved.
+    </p>
+  </footer>
+</body>
+
+</html>
